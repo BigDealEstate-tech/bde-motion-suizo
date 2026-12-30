@@ -1,0 +1,6 @@
+renders/*.mp4
+inputs/private/
+node_modules/
+.env
+.DS_Store
+__pycache__/
